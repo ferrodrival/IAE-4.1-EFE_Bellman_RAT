@@ -1,0 +1,17 @@
+{
+  "_nota": "Manifiesto de semillas: cada experimento lee la suya de aquí para poder repetir la corrida.",
+  "exp0": 20261119,
+  "expB1": {
+    "ql": "semilla = número de corrida (0, 1, ...), el protocolo de Paul et al.",
+    "dpefe": 10
+  },
+  "expB2": 20261120,
+  "expB3": 20261121,
+  "exp1": 20261122,
+  "exp1_exploratorio": 20261123,
+  "exp1_es": 20261124,
+  "exp2": 20261125,
+  "exp3": 20261126,
+  "exp4": 20261127,
+  "exp5": 20261128
+}

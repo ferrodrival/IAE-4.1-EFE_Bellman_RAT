@@ -1,0 +1,9 @@
+tabla,numero,recalculado,guardado,ok
+exp1_resumen,"aciertos EFE-DP b=1, sin ruido, 144",41.2,41.2,True
+exp1_resumen,"ARC EFE-DP b=1, sin ruido, 144",-0.5643049197958033,-0.5643049197958033,True
+exp1_wilcoxon_1_1,p Wilcoxon sondeos EFE-DP contra Bellman,1.1470174721804823e-21,1.1470174721804823e-21,True
+exp1_semejanza_1_3,rho Spearman EFE-DP b=1 contra % a 15 s,0.581557310873954,0.581557310873954,True
+exp2_resumen,"Psi medio EFE-DP b=1, inglés, sin ruido",1.0917398871513164,1.0917398871513164,True
+exp3_h5,"rho(acierto RAT, Psi) EFE-DP, sin ruido, lambda 0",0.38764782505798806,0.38764782505798806,True
+exp4a_rat,"acierto EFE-DP b=1 sin IG, sin ruido",0.19930555555555557,0.19930555555555557,True
+B1 (README),media de su DPEFE 100 x 50 (texto: 9.818),9.818,9.818,True

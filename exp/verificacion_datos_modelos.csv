@@ -1,0 +1,59 @@
+bloque,que,valor,esperado,ok
+D1,pistas (src),12217,12217,True
+D1,pistas (pandas) = src,12217,12217,True
+D1,aristas (pandas) = src,1387531,1387531,True
+D1,máx |fuerza src - pandas| (20k aristas),0.00e+00,0,True
+D1,"fuerzas en (0, 1]","[0.0033, 0.3826]","(0, 1]",True
+D1,grafías separadas (src),[],las que el archivo trae como pistas distintas,True
+D1,pistas cuya fuerza suma > 1,ninguna,ninguna,True
+D2,pistas (src),13498,13498,True
+D2,pistas (pandas) = src,13498,13498,True
+D2,aristas (pandas) = src,1057184,1057184,True
+D2,máx |fuerza src - pandas| (20k aristas),0.00e+00,0,True
+D2,"fuerzas en (0, 1]","[0.0049, 0.4604]","(0, 1]",True
+D2,grafías separadas (src),"['Biblia', 'Boca', 'Papa', 'Rusia', 'USA']",las que el archivo trae como pistas distintas,True
+D2,pistas cuya fuerza suma > 1,ninguna,ninguna,True
+D3,ítems de Bowden,144,144,True
+D3,cubiertos (independiente),101,101,True
+D3,cubiertos (src) = independiente,101,101,True
+D4,palabras que pandas leería como NaN en items_en_v4.csv (se conservan con keep_default_na=False),"[('null', 'prueba')]",conservadas,True
+D4,palabras que pandas leería como NaN en items_es_v4.csv (se conservan con keep_default_na=False),ninguna,conservadas,True
+D4,palabras que pandas leería como NaN en pares_en_v2.csv (se conservan con keep_default_na=False),ninguna,conservadas,True
+D4,palabras que pandas leería como NaN en pares_es_v2.csv (se conservan con keep_default_na=False),ninguna,conservadas,True
+D4,entrenamiento / prueba,1592 / 408,1592 / 408,True
+D4,tríadas repetidas entre entrenamiento y prueba,0,0,True
+D4,tríadas de Bowden dentro de los generados,0,0,True
+D4,soluciones de Bowden reutilizadas (informativo),0,cualquiera; no es fuga si la tríada es otra,True
+D4,"P_i = fuerza(pista_i -> solución), máx dif",0.00e+00,0,True
+D4,"P_item = promedio de P1, P2, P3, máx dif",0.00e+00,0,True
+D4,fracción con enlace pista -> solución en las 3,1.000,1.000,True
+D5,entrenamiento / prueba,1000 / 300,1000 / 300,True
+D5,puente_mejor está en las dos listas R1,1300/1300,1300/1300,True
+D5,a_mejor = máx A_T[w] A_V[w] y puente_mejor lo alcanza (empates válidos),1300/1300,1300/1300,True
+D5,k_comunes = número de puentes en R1,1300/1300,1300/1300,True
+M1,"k, q (src) = independiente en 150 ítems",150/150,150/150,True
+M1,número de estados n con n1+n2+n3 <= 10,286,286,True
+M1,máx |h src - independiente| (286 estados x 3),0.0e+00,0,True
+M1,máx |p src - independiente|,0.0e+00,0,True
+M1,"S(0,0,0) = 1 (prior: ningún ítem descartado)",1.0,1.0,True
+M1,S(n) no crece al sondear más (supervivencia),True,True,True
+M1,"h_i(0,0,0) (informativo: las tres pistas casi iguales)","[np.float64(0.0773), np.float64(0.0854), np.float64(0.0785)]",≈ parejo,True
+M1,"p_i(0,0,0) (informativo)","[np.float64(0.6179), np.float64(0.5), np.float64(0.544)]","en [0, 1]",True
+M2,máx |V src - independiente|,0.0e+00,0,True
+M2,"V(0,0,0)",0.04384,> 0 si conviene empezar a buscar,True
+M3,"máx |G src - independiente|, beta = 1",0.0e+00,0,True
+M3,"máx |G src - independiente|, beta = 4",0.0e+00,0,True
+M3,"máx |G src - independiente|, beta = 16",0.0e+00,0,True
+M3,máx |G sin IG src - independiente|,0.0e+00,0,True
+M3,"softmax(-1024 G) suma 1 en (0,0,0)",1.0,1.0,True
+M4,"máx |G src - independiente|, beta = 1",0.0e+00,0,True
+M5,EFE-h1 beta = 1e9: acción óptima de Bellman miope,220/220,220/220,True
+M5,EFE-DP beta = 1e9: acción óptima de Bellman (T),220/220,220/220,True
+M6,"k, q de cottage/swiss/cake","k = [1, 1, 11], q = [1, 1, 0]",algún q = 1 (cheese se encuentra),True
+M6,máximo de sondeos del aleatorio en los 144,10,<= 10,True
+M7,P0(.|T) suma 1 (50 tópicos),"[1.000000, 1.000000]",1.0,True
+M7,Psi_m(m|T) = 0 para el asociado más fuerte m,True,True,True
+M7,"fuerzas R2+R3 en (0, 1]","[0.0050, 0.2865]","(0, 1]",True
+M7,fracción de asociados R1 que también salen en R2+R3 (informativo),0.51,la adecuación no es independiente de la memoria: mismas personas,True
+M8,"ítems de Bowden en que Q(parar) >= Q(sondear) en (0,0,0)",144/144,≈ 144/144 (por eso acierta 0),True
+M8,"pesos aprendidos (sondear: 1, n_i/T, Σn/T, f, log f; parar: 1, Σn/T)","[-0.003, -0.017, -0.071, -0.002, 0.005, 0.0, 0.0]",informativo,True

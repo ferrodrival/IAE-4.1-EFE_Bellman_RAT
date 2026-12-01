@@ -1,0 +1,7 @@
+ambiente,programa,contra,nuestra,suya,ic_tabla_nuestra,dif_lo,dif_hi,cumple
+estacionario,decae (desde 1),su Q decae,69.262,80.444,"[68.45, 70.07]",-11.758024999999995,-10.62400000000001,False
+estacionario,0.1 según su código (luego decae),su Q 0.1,69.262,97.785,"[68.45, 70.07]",-28.940025,-28.111974999999983,False
+estacionario,0.1 fijo (según su tabla),su Q 0.1,97.998,97.785,"[97.71, 98.28]",-0.06599999999998829,0.5010500000000174,True
+no estacionario,decae (desde 1),su Q decae,65.728,65.126,"[64.52, 66.94]",-0.013049999999990814,1.233999999999995,True
+no estacionario,0.1 según su código (luego decae),su Q 0.1,65.728,66.079,"[64.52, 66.94]",-1.7000000000000028,1.0380249999999964,True
+no estacionario,0.1 fijo (según su tabla),su Q 0.1,88.943,66.079,"[87.21, 90.68]",21.50099999999999,24.23302499999999,False

@@ -1,0 +1,86 @@
+muestra,resultado,valor,detalle
+0,"H5 determinista, EFE-DP, λ = 0",indeterminado,"ρ = 0.00 [-0.15, 0.15]"
+0,"H5 determinista, EFE-DP, λ = 0.25",indeterminado,"ρ = 0.08 [-0.05, 0.22]"
+0,"H5 determinista, EFE-h1, λ = 0",compromiso (H5),"ρ = -0.39 [-0.50, -0.27]"
+0,"H5 determinista, EFE-h1, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.21 [0.07, 0.35]"
+0,"H5 ruido 0.5, EFE-DP, λ = 0",compromiso (H5),"ρ = -0.36 [-0.49, -0.24]"
+0,"H5 ruido 0.5, EFE-DP, λ = 0.25",indeterminado,"ρ = -0.03 [-0.17, 0.12]"
+0,"H5 ruido 0.5, EFE-h1, λ = 0",compromiso (H5),"ρ = -0.47 [-0.58, -0.36]"
+0,"H5 ruido 0.5, EFE-h1, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.21 [0.08, 0.34]"
+0,"Exp. 2 H.3 (λ = 0) determinista, EFE-h1","ρ ≥ 0, n.s.","ρ = 0.14, p = 0.478"
+0,"Exp. 2 H.3 (λ = 0) determinista, EFE-DP","ρ ≥ 0, n.s.","ρ = 0.04, p = 0.577"
+0,"Exp. 2 H.3 (λ = 0) ruido 0.5, EFE-h1","ρ ≥ 0, p < 0.05","ρ = 0.19, p = 0.000"
+0,"Exp. 2 H.3 (λ = 0) ruido 0.5, EFE-DP","ρ ≥ 0, p < 0.05","ρ = 0.21, p = 0.000"
+0,"Exp. 2 E4 (λ > 0): casos con 'menos β, más novedad'",8 de 12,
+0,"Exp. 2 determinista: adecuación, EFE-DP β = 1 − Bellman",EFE mayor,+0.005
+0,"Exp. 2 determinista: novedad Ψ, EFE-DP β = 1 − Bellman",Bellman mayor o igual,-0.105
+0,"Exp. 2 ruido 0.5: adecuación, EFE-DP β = 1 − Bellman",EFE mayor,+0.017
+0,"Exp. 2 ruido 0.5: novedad Ψ, EFE-DP β = 1 − Bellman",Bellman mayor o igual,-0.163
+1,"H5 determinista, EFE-DP, λ = 0",compromiso (H5),"ρ = -0.19 [-0.31, -0.06]"
+1,"H5 determinista, EFE-DP, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.21 [0.07, 0.34]"
+1,"H5 determinista, EFE-h1, λ = 0",indeterminado,"ρ = 0.13 [-0.01, 0.26]"
+1,"H5 determinista, EFE-h1, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.27 [0.14, 0.39]"
+1,"H5 ruido 0.5, EFE-DP, λ = 0",compromiso (H5),"ρ = -0.33 [-0.45, -0.19]"
+1,"H5 ruido 0.5, EFE-DP, λ = 0.25",indeterminado,"ρ = 0.02 [-0.12, 0.16]"
+1,"H5 ruido 0.5, EFE-h1, λ = 0",compromiso (H5),"ρ = -0.35 [-0.47, -0.22]"
+1,"H5 ruido 0.5, EFE-h1, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.20 [0.07, 0.32]"
+1,"Exp. 2 H.3 (λ = 0) determinista, EFE-h1","ρ < 0 (menos β, más novedad), n.s.","ρ = -0.07, p = 0.617"
+1,"Exp. 2 H.3 (λ = 0) determinista, EFE-DP","ρ ≥ 0, n.s.","ρ = 0.02, p = 0.838"
+1,"Exp. 2 H.3 (λ = 0) ruido 0.5, EFE-h1","ρ ≥ 0, p < 0.05","ρ = 0.19, p = 0.000"
+1,"Exp. 2 H.3 (λ = 0) ruido 0.5, EFE-DP","ρ ≥ 0, p < 0.05","ρ = 0.21, p = 0.000"
+1,"Exp. 2 E4 (λ > 0): casos con 'menos β, más novedad'",8 de 12,
+1,"Exp. 2 determinista: adecuación, EFE-DP β = 1 − Bellman",EFE mayor,+0.007
+1,"Exp. 2 determinista: novedad Ψ, EFE-DP β = 1 − Bellman",Bellman mayor o igual,-0.036
+1,"Exp. 2 ruido 0.5: adecuación, EFE-DP β = 1 − Bellman",EFE mayor,+0.025
+1,"Exp. 2 ruido 0.5: novedad Ψ, EFE-DP β = 1 − Bellman",Bellman mayor o igual,-0.080
+2,"H5 determinista, EFE-DP, λ = 0",indeterminado,"ρ = 0.10 [-0.04, 0.23]"
+2,"H5 determinista, EFE-DP, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.31 [0.17, 0.44]"
+2,"H5 determinista, EFE-h1, λ = 0",indeterminado,"ρ = 0.01 [-0.14, 0.14]"
+2,"H5 determinista, EFE-h1, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.43 [0.31, 0.53]"
+2,"H5 ruido 0.5, EFE-DP, λ = 0",compromiso (H5),"ρ = -0.22 [-0.35, -0.09]"
+2,"H5 ruido 0.5, EFE-DP, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.42 [0.31, 0.53]"
+2,"H5 ruido 0.5, EFE-h1, λ = 0",compromiso (H5),"ρ = -0.25 [-0.38, -0.12]"
+2,"H5 ruido 0.5, EFE-h1, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.47 [0.36, 0.57]"
+2,"Exp. 2 H.3 (λ = 0) determinista, EFE-h1","ρ < 0 (menos β, más novedad), p < 0.05","ρ = -0.25, p = 0.010"
+2,"Exp. 2 H.3 (λ = 0) determinista, EFE-DP","ρ < 0 (menos β, más novedad), p < 0.05","ρ = -0.36, p = 0.001"
+2,"Exp. 2 H.3 (λ = 0) ruido 0.5, EFE-h1","ρ ≥ 0, p < 0.05","ρ = 0.22, p = 0.000"
+2,"Exp. 2 H.3 (λ = 0) ruido 0.5, EFE-DP","ρ ≥ 0, p < 0.05","ρ = 0.24, p = 0.000"
+2,"Exp. 2 E4 (λ > 0): casos con 'menos β, más novedad'",7 de 12,
+2,"Exp. 2 determinista: adecuación, EFE-DP β = 1 − Bellman",EFE mayor,+0.013
+2,"Exp. 2 determinista: novedad Ψ, EFE-DP β = 1 − Bellman",EFE mayor,+0.060
+2,"Exp. 2 ruido 0.5: adecuación, EFE-DP β = 1 − Bellman",EFE mayor,+0.025
+2,"Exp. 2 ruido 0.5: novedad Ψ, EFE-DP β = 1 − Bellman",Bellman mayor o igual,-0.030
+3,"H5 determinista, EFE-DP, λ = 0",sin compromiso: refuta H5,"ρ = 0.28 [0.14, 0.41]"
+3,"H5 determinista, EFE-DP, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.50 [0.40, 0.60]"
+3,"H5 determinista, EFE-h1, λ = 0",sin compromiso: refuta H5,"ρ = 0.31 [0.17, 0.43]"
+3,"H5 determinista, EFE-h1, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.54 [0.43, 0.63]"
+3,"H5 ruido 0.5, EFE-DP, λ = 0",compromiso (H5),"ρ = -0.16 [-0.29, -0.03]"
+3,"H5 ruido 0.5, EFE-DP, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.29 [0.17, 0.41]"
+3,"H5 ruido 0.5, EFE-h1, λ = 0",indeterminado,"ρ = -0.05 [-0.20, 0.09]"
+3,"H5 ruido 0.5, EFE-h1, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.46 [0.34, 0.57]"
+3,"Exp. 2 H.3 (λ = 0) determinista, EFE-h1","ρ < 0 (menos β, más novedad), n.s.","ρ = -0.26, p = 0.052"
+3,"Exp. 2 H.3 (λ = 0) determinista, EFE-DP","ρ < 0 (menos β, más novedad), p < 0.05","ρ = -0.38, p = 0.001"
+3,"Exp. 2 H.3 (λ = 0) ruido 0.5, EFE-h1","ρ ≥ 0, p < 0.05","ρ = 0.21, p = 0.000"
+3,"Exp. 2 H.3 (λ = 0) ruido 0.5, EFE-DP","ρ ≥ 0, p < 0.05","ρ = 0.21, p = 0.000"
+3,"Exp. 2 E4 (λ > 0): casos con 'menos β, más novedad'",8 de 12,
+3,"Exp. 2 determinista: adecuación, EFE-DP β = 1 − Bellman",EFE mayor,+0.037
+3,"Exp. 2 determinista: novedad Ψ, EFE-DP β = 1 − Bellman",EFE mayor,+0.053
+3,"Exp. 2 ruido 0.5: adecuación, EFE-DP β = 1 − Bellman",EFE mayor,+0.025
+3,"Exp. 2 ruido 0.5: novedad Ψ, EFE-DP β = 1 − Bellman",Bellman mayor o igual,-0.073
+4,"H5 determinista, EFE-DP, λ = 0",compromiso (H5),"ρ = -0.28 [-0.40, -0.14]"
+4,"H5 determinista, EFE-DP, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.62 [0.53, 0.69]"
+4,"H5 determinista, EFE-h1, λ = 0",compromiso (H5),"ρ = -0.41 [-0.52, -0.30]"
+4,"H5 determinista, EFE-h1, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.63 [0.55, 0.70]"
+4,"H5 ruido 0.5, EFE-DP, λ = 0",compromiso (H5),"ρ = -0.39 [-0.50, -0.26]"
+4,"H5 ruido 0.5, EFE-DP, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.47 [0.37, 0.56]"
+4,"H5 ruido 0.5, EFE-h1, λ = 0",compromiso (H5),"ρ = -0.37 [-0.49, -0.25]"
+4,"H5 ruido 0.5, EFE-h1, λ = 0.25",sin compromiso: refuta H5,"ρ = 0.56 [0.46, 0.64]"
+4,"Exp. 2 H.3 (λ = 0) determinista, EFE-h1","ρ < 0 (menos β, más novedad), n.s.","ρ = -0.10, p = 0.205"
+4,"Exp. 2 H.3 (λ = 0) determinista, EFE-DP","ρ < 0 (menos β, más novedad), n.s.","ρ = -0.01, p = 0.733"
+4,"Exp. 2 H.3 (λ = 0) ruido 0.5, EFE-h1","ρ ≥ 0, p < 0.05","ρ = 0.13, p = 0.001"
+4,"Exp. 2 H.3 (λ = 0) ruido 0.5, EFE-DP","ρ ≥ 0, p < 0.05","ρ = 0.16, p = 0.000"
+4,"Exp. 2 E4 (λ > 0): casos con 'menos β, más novedad'",9 de 12,
+4,"Exp. 2 determinista: adecuación, EFE-DP β = 1 − Bellman",EFE mayor,+0.010
+4,"Exp. 2 determinista: novedad Ψ, EFE-DP β = 1 − Bellman",Bellman mayor o igual,-0.055
+4,"Exp. 2 ruido 0.5: adecuación, EFE-DP β = 1 − Bellman",EFE mayor,+0.024
+4,"Exp. 2 ruido 0.5: novedad Ψ, EFE-DP β = 1 − Bellman",Bellman mayor o igual,-0.042

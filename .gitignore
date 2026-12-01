@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Datos externos (SWOW, Bowden) y los ítems y pares generados sobre SWOW: no se redistribuyen (ver README.md)
+datos/
+# Repositorios de los autores para los benchmarks: se clonan aparte (ver README.md)
+referencias/
+# Salidas crudas que se regeneran al volver a correr los experimentos (horas)
+exp/exp0_datos/raw/
+exp/exp1_rat/raw/
+exp/exp2_metaforas/raw/
+exp/exp3_cruce/raw/
+exp/exp4_ablaciones/raw/
+exp/estadistica/raw/
+exp/robustez_es/muestra_*/
+# se conserva la corrida larga de la DPEFE de Paul et al. (40 KB): sin ella, volver a correr tarda 7.5 h
+exp/expB_benchmarks/raw/*
+!exp/expB_benchmarks/raw/b1_dpefe_paul_100x50.npy
+# tablas del exp0 con los ítems de Bowden (no se redistribuyen)
+exp/exp0_datos/tables/cobertura_bowden_*.csv
+# copias que escriben los scripts de gráficas y que el repositorio no usa (las figuras van en PNG)
+exp/*/figs/*.pdf
+exp/exp2_metaforas/figs/exp2_curva.png
+exp/exp2_metaforas/figs/exp2_E4_curva_lambda.png

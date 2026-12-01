@@ -1,0 +1,18 @@
+resultado,original,repiten_original,muestras,mas_frecuente,veces_mas_frecuente,por_muestra
+"H5 determinista, EFE-DP, λ = 0",indeterminado,2,5,indeterminado,2,0: indeterminado | 1: compromiso (H5) | 2: indeterminado | 3: sin compromiso: refuta H5 | 4: compromiso (H5)
+"H5 determinista, EFE-DP, λ = 0.25",indeterminado,1,5,sin compromiso: refuta H5,4,0: indeterminado | 1: sin compromiso: refuta H5 | 2: sin compromiso: refuta H5 | 3: sin compromiso: refuta H5 | 4: sin compromiso: refuta H5
+"H5 determinista, EFE-h1, λ = 0",compromiso (H5),2,5,compromiso (H5),2,0: compromiso (H5) | 1: indeterminado | 2: indeterminado | 3: sin compromiso: refuta H5 | 4: compromiso (H5)
+"H5 determinista, EFE-h1, λ = 0.25",sin compromiso: refuta H5,5,5,sin compromiso: refuta H5,5,0: sin compromiso: refuta H5 | 1: sin compromiso: refuta H5 | 2: sin compromiso: refuta H5 | 3: sin compromiso: refuta H5 | 4: sin compromiso: refuta H5
+"H5 ruido 0.5, EFE-DP, λ = 0",compromiso (H5),5,5,compromiso (H5),5,0: compromiso (H5) | 1: compromiso (H5) | 2: compromiso (H5) | 3: compromiso (H5) | 4: compromiso (H5)
+"H5 ruido 0.5, EFE-DP, λ = 0.25",indeterminado,2,5,sin compromiso: refuta H5,3,0: indeterminado | 1: indeterminado | 2: sin compromiso: refuta H5 | 3: sin compromiso: refuta H5 | 4: sin compromiso: refuta H5
+"H5 ruido 0.5, EFE-h1, λ = 0",compromiso (H5),4,5,compromiso (H5),4,0: compromiso (H5) | 1: compromiso (H5) | 2: compromiso (H5) | 3: indeterminado | 4: compromiso (H5)
+"H5 ruido 0.5, EFE-h1, λ = 0.25",sin compromiso: refuta H5,5,5,sin compromiso: refuta H5,5,0: sin compromiso: refuta H5 | 1: sin compromiso: refuta H5 | 2: sin compromiso: refuta H5 | 3: sin compromiso: refuta H5 | 4: sin compromiso: refuta H5
+"Exp. 2 H.3 (λ = 0) determinista, EFE-h1","ρ ≥ 0, n.s.",1,5,"ρ < 0 (menos β, más novedad), n.s.",3,"0: ρ ≥ 0, n.s. | 1: ρ < 0 (menos β, más novedad), n.s. | 2: ρ < 0 (menos β, más novedad), p < 0.05 | 3: ρ < 0 (menos β, más novedad), n.s. | 4: ρ < 0 (menos β, más novedad), n.s."
+"Exp. 2 H.3 (λ = 0) determinista, EFE-DP","ρ ≥ 0, n.s.",2,5,"ρ ≥ 0, n.s.",2,"0: ρ ≥ 0, n.s. | 1: ρ ≥ 0, n.s. | 2: ρ < 0 (menos β, más novedad), p < 0.05 | 3: ρ < 0 (menos β, más novedad), p < 0.05 | 4: ρ < 0 (menos β, más novedad), n.s."
+"Exp. 2 H.3 (λ = 0) ruido 0.5, EFE-h1","ρ ≥ 0, p < 0.05",5,5,"ρ ≥ 0, p < 0.05",5,"0: ρ ≥ 0, p < 0.05 | 1: ρ ≥ 0, p < 0.05 | 2: ρ ≥ 0, p < 0.05 | 3: ρ ≥ 0, p < 0.05 | 4: ρ ≥ 0, p < 0.05"
+"Exp. 2 H.3 (λ = 0) ruido 0.5, EFE-DP","ρ ≥ 0, p < 0.05",5,5,"ρ ≥ 0, p < 0.05",5,"0: ρ ≥ 0, p < 0.05 | 1: ρ ≥ 0, p < 0.05 | 2: ρ ≥ 0, p < 0.05 | 3: ρ ≥ 0, p < 0.05 | 4: ρ ≥ 0, p < 0.05"
+"Exp. 2 E4 (λ > 0): casos con 'menos β, más novedad'",8 de 12,3,5,8 de 12,3,0: 8 de 12 | 1: 8 de 12 | 2: 7 de 12 | 3: 8 de 12 | 4: 9 de 12
+"Exp. 2 determinista: adecuación, EFE-DP β = 1 − Bellman",EFE mayor,5,5,EFE mayor,5,0: EFE mayor | 1: EFE mayor | 2: EFE mayor | 3: EFE mayor | 4: EFE mayor
+"Exp. 2 determinista: novedad Ψ, EFE-DP β = 1 − Bellman",Bellman mayor o igual,3,5,Bellman mayor o igual,3,0: Bellman mayor o igual | 1: Bellman mayor o igual | 2: EFE mayor | 3: EFE mayor | 4: Bellman mayor o igual
+"Exp. 2 ruido 0.5: adecuación, EFE-DP β = 1 − Bellman",EFE mayor,5,5,EFE mayor,5,0: EFE mayor | 1: EFE mayor | 2: EFE mayor | 3: EFE mayor | 4: EFE mayor
+"Exp. 2 ruido 0.5: novedad Ψ, EFE-DP β = 1 − Bellman",Bellman mayor o igual,5,5,Bellman mayor o igual,5,0: Bellman mayor o igual | 1: Bellman mayor o igual | 2: Bellman mayor o igual | 3: Bellman mayor o igual | 4: Bellman mayor o igual
