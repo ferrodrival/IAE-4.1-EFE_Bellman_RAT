@@ -5,7 +5,7 @@ Import it from a plotting script:
     import paleta
     paleta.aplicar()                       # sans-serif font, PDF fonts, pastel colour cycle
     ax.bar(x, y, color=paleta.medio[0], edgecolor=paleta.borde[0])
-    paleta.guardar(fig, "Figuras/mi_grafica")   # mi_grafica.pdf + mi_grafica.png (alpha)
+    paleta.guardar(fig, "Figuras/mi_grafica")   # mi_grafica.pdf + mi_grafica.png (fondo blanco)
 
 Or run it to preview the palette:  python paleta.py --muestra muestra.png
 
@@ -77,20 +77,20 @@ def aplicar(tamano=8, fuente="latex"):
         "lines.linewidth": 1.6,
         "legend.frameon": False,
         "savefig.bbox": "tight",
-        "savefig.transparent": True,        # PNGs (and PDFs) without a background
+        "savefig.transparent": False,       # fondo blanco: en el tema oscuro de GitHub un PNG transparente
+        "savefig.facecolor": "white",       # se ve negro y los ejes y textos oscuros no se leen
     })
 
 
 def guardar(fig, ruta, dpi=300):
-    """Save a figure as <ruta>.pdf (for the document) and <ruta>.png with a transparent
-    background (alpha), the two outputs every ci-diagramas data figure delivers together with
-    its .py script. `ruta` has no extension. Returns the two paths."""
+    """Save a figure as <ruta>.pdf (for the document, transparent) and <ruta>.png with a white
+    background, so it reads in any viewer theme. `ruta` has no extension. Returns the two paths."""
     from pathlib import Path
     ruta = Path(ruta)
     ruta.parent.mkdir(parents=True, exist_ok=True)
     pdf, png = ruta.with_suffix(".pdf"), ruta.with_suffix(".png")
     fig.savefig(pdf, transparent=True)
-    fig.savefig(png, dpi=dpi, transparent=True)
+    fig.savefig(png, dpi=dpi, transparent=False, facecolor="white")
     return pdf, png
 
 

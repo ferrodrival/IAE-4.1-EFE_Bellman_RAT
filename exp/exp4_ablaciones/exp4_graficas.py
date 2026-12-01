@@ -4,7 +4,7 @@ No vuelve a correr las ablaciones: lee los episodios de exp4_ablaciones.ipynb (i
 calcula todo lo que se grafica. La única excepción es la correlación de Spearman con las personas, que
 se lee de tables/exp4b_rat.csv (la calculó el notebook, con IC bootstrap por ítem).
 
-Salidas en figs/ (PDF + PNG con fondo transparente):
+Salidas en figs/ (PDF + PNG con fondo blanco):
   exp4a_sin_ig.*        (a) sin término epistémico: acierto, sondeos y ARC contra beta, con y sin IG
   exp4b_sin_fuerzas.*   (b) sin fuerzas de asociación: acierto, Spearman con las personas y metáforas
 Además imprime los valores de la Tabla 5 del artículo, para comprobarlos.
